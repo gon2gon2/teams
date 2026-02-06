@@ -1,0 +1,12 @@
+# Runtime (agents generate these)
+upstream.git/
+agent_logs/
+current_tasks/
+messages/
+test_results/
+
+# OS
+.DS_Store
+
+# Claude
+.claude/settings.local.json
